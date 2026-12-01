@@ -1,12 +1,8 @@
 {
   "login": "sakarkhadka10",
-  "from": "2025-11-30",
-  "through": "2026-11-29",
+  "from": "2025-12-01",
+  "through": "2026-11-30",
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 4
-    },
     {
       "date": "2025-12-01",
       "count": 3
@@ -1462,6 +1458,10 @@
     {
       "date": "2026-11-29",
       "count": 5
+    },
+    {
+      "date": "2026-11-30",
+      "count": 1
     }
   ],
   "public_indexed_commits": 113,
