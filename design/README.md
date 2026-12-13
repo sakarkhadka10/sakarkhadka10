@@ -21,7 +21,7 @@ The kite, flight trail, cover plane, and star use CSS animations inside standalo
 
 ## Core skills
 
-The toolbox intentionally shows 12 primary skills, grouped like the portfolio: Frontend (TypeScript, React, Next.js, Tailwind CSS), Backend (Node.js, NestJS), Data & ORM (PostgreSQL, Drizzle, Redis), and Cloud & tools (Docker, Cloudflare, Git). `SKILL_GROUPS` and `render_workbench()` in `.github/scripts/notebook_art.py` are the shared source for both desktop and mobile. This keeps the section concise and prevents the two layouts drifting apart.
+The toolbox intentionally shows 13 primary skills, grouped like the portfolio: Frontend (TypeScript, React, Next.js, Tailwind CSS), Backend (Node.js, NestJS, Rust), Data & ORM (PostgreSQL, Drizzle, Redis), and Cloud & tools (Docker, Cloudflare, Git). `SKILL_GROUPS` and `render_workbench()` in `.github/scripts/notebook_art.py` are the shared source for both desktop and mobile. This keeps the section concise and prevents the two layouts drifting apart.
 
 ## What the activity journal measures
 

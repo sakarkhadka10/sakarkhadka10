@@ -57,6 +57,7 @@ SKILL_GROUPS = [
     ]),
     ('Backend', YELLOW, [
         ('nodedotjs', 'Node.js', '#43853d'), ('nestjs', 'NestJS', '#e0234e'),
+        ('rust', 'Rust', '#000000'),
     ]),
     ('Data & ORM', MINT, [
         ('postgresql', 'PostgreSQL', '#4169e1'), ('drizzle', 'Drizzle', '#4f661d'),

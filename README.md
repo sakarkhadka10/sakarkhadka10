@@ -20,7 +20,7 @@
 <p align="center"><a href="https://www.sakarkhadka.com.np/projects">Explore the full project notebook ↗</a></p>
 
 <picture><source media="(max-width: 600px)" srcset="assets/heading-skills-mobile.svg" /><img src="assets/heading-skills.svg" width="100%" alt="02 / The workbench — tools of the trade" /></picture>
-<picture><source media="(max-width: 600px)" srcset="assets/workbench-mobile.svg" /><img src="assets/workbench.svg" width="100%" alt="Core skills: Frontend — TypeScript, React, Next.js, Tailwind CSS. Backend — Node.js, NestJS. Data — PostgreSQL, Drizzle, Redis. Cloud and tools — Docker, Cloudflare, Git." /></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/workbench-mobile.svg" /><img src="assets/workbench.svg" width="100%" alt="Core skills: Frontend — TypeScript, React, Next.js, Tailwind CSS. Backend — Node.js, NestJS, Rust. Data — PostgreSQL, Drizzle, Redis. Cloud and tools — Docker, Cloudflare, Git." /></picture>
 
 <picture><source media="(max-width: 600px)" srcset="assets/heading-activity-mobile.svg" /><img src="assets/heading-activity.svg" width="100%" alt="03 / Code in motion — one day at a time" /></picture>
 <a href="https://github.com/sakarkhadka10?tab=overview"><picture><source media="(max-width: 600px)" srcset="assets/activity-mobile.svg" /><img src="assets/activity.svg" width="100%" alt="My commit journal: contributions, indexed public commits, longest streak, public repository stars, and a year of contribution activity" /></picture></a>
